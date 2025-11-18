@@ -1,0 +1,74 @@
+#navbarNav {
+    justify-content: center;   
+}
+
+.img-cursos {
+    width: 200%;
+    height: auto;
+    border-radius: 30px;
+    max-width: 600px;
+    max-height: 600px;
+    margin-left: 2%;
+}
+
+section {
+    display: flex;
+}
+
+aside {
+    flex: 1;
+    max-width: 800px;
+}
+
+fieldset {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 5rem;
+}
+
+h3{
+    text-align: center;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    padding-top: 3rem;
+}
+
+p{
+    text-align: auto;
+    padding: 3rem;
+    text-align: justify;
+    font-size: 20px ;
+}
+
+#ti-curso {
+    background-color: #4682B4;
+    border-radius: 30px;
+}
+
+#meio-ambiente {
+    background-color:#3CB371;
+}
+
+#quimica {
+    background-color:#FF00FF;
+}
+
+#nutricao {
+    background-color:#ce6350;
+}
+
+#adm {
+    background-color:#DB7093;
+}
+
+.cursos-geral {
+    border-radius: 30px;
+    margin: 3px;
+    font-size: 15px;
+    user-select: none;
+}
+
+.cursos {
+    gap: 50px;
+}

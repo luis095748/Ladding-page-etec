@@ -1,0 +1,10 @@
+#navbarNav {
+    justify-content: center;   
+}
+
+.descricao{
+    text-align: center;
+    justify-content: center;
+    background-color: #c25c55;
+    height: 60px
+}

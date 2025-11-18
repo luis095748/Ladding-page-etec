@@ -1,0 +1,34 @@
+#navbarNav {
+    justify-content: center;   
+}
+
+
+.contato {
+    border: solid 0.5px;
+    border-radius: 4px;
+    text-align: center;
+    padding-top: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+#titulo {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.corp {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.frame {
+    margin-top: 3rem;
+    justify-content: center;
+    display: flex;
+}
+
+
+
